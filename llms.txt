@@ -1,0 +1,54 @@
+# Northwind Studio
+
+> Brand and web design for companies ready to grow
+
+Northwind is a four-person design studio in Manchester: brand identity, websites and launch campaigns for founders and marketing teams, delivered in weeks rather than months.
+
+## About
+
+We are four people who have worked together since 2017: two designers, a writer and a developer. Small on purpose, so the people you meet in the first call are the people who do the work.
+
+We take on six to eight projects a year. Each one gets a fixed scope, a fixed price and a launch date in the proposal, and we have hit the date on all but two of them.
+
+## Services
+
+- **Brand identity** (from £6,000): Strategy, name and voice if you need them, logo, type, colour and the rules to use them. Five to seven weeks.
+- **Websites** (from £9,000): Design and build, content included, on a static host you own. Six weeks from kick-off to launch.
+- **Launch campaigns** (from £3,500): Landing pages, films and ads for a product launch, run for four weeks with weekly numbers.
+- **Design retainer** (from £2,400 a month): Two days a week of design and development for teams that ship every week.
+
+## Selected work
+
+- **Fieldnote** (Brand, website · +38% demo requests): A field-research tool that looked like a spreadsheet. New identity and a website built around the product, launched in six weeks.
+- **Oakline Architecture** (Brand, website · 3 awards): A practice with twenty years of work and no way to show it. A portfolio site that puts the buildings first.
+- **Marrow & Co** (Packaging, shop · 2.1× online sales): Knife makers in Sheffield. Packaging, photography and a shop that loads in under a second.
+- **Tessa Health** (Launch campaign · 9,400 sign-ups): The launch of a patient app: landing pages, film and a four-week campaign.
+- **Harbor Coffee Roasters** (Brand, packaging): A roastery going from wholesale to retail; a brand that works on a bag and on a van.
+- **Lumo** (Website · 6-week build): A payments company’s marketing site rebuilt as a static site with forms and analytics, no CMS to maintain.
+
+## Contact
+
+- Address: Unit 4, Beehive Mill, Jersey Street, Manchester M4 6JG
+- Hours: Monday to Friday 9:00 to 18:00
+- Phone: 0161 555 0177
+- Email: studio@northwind.example
+
+## Questions
+
+### How does a project start?
+
+A call, then a written proposal within a week: scope, price, launch date and who does what. You decide after that; the call and the proposal cost nothing.
+
+### How long does a website take?
+
+Six weeks for most marketing sites, from kick-off to launch. Brand identity runs five to seven weeks. Both dates go in the proposal.
+
+### What does it cost?
+
+Fixed prices for defined projects, starting at the figures above. No hourly billing, no surprises; a change in scope is agreed in writing before it is worked on.
+
+### What happens after launch?
+
+You own the files and the hosting. Most clients keep us on a small retainer for changes and campaigns; some never need to.
+
+_Agency website template by Statpio._
